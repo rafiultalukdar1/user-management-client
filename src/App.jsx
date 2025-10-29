@@ -1,10 +1,13 @@
 import './App.css'
+import Users from './components/Users';
+
+const usersPromise = fetch('http://localhost:3000/users').then(res => res.json());
 
 function App() {
 
   return (
     <>
-      user-management-client
+      <Users usersPromise={usersPromise}></Users>
     </>
   )
 }
